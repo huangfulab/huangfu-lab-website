@@ -124,7 +124,15 @@
     "role": "Graduate Research Assistant",
     "start_year": 2025,
     "years": "",
-    "image": "",
+    "image": "anella-lefebvre.jpg",
+    "alumni": false
+  },
+  {
+    "name": "Maximillian Carlino",
+    "role": "Graduate Research Assistant",
+    "start_year": null,
+    "years": "",
+    "image": "maximillian-carlino.png",
     "alumni": false
   },
   {
