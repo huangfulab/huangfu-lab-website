@@ -5,15 +5,15 @@
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Endoderm Perturb-Seq Browser</title>
-<meta name="description" content="Endoderm Perturb-Seq Browser — explore transcription factor perturbation effects on gene expression during human definitive endoderm differentiation. From Huangfu Lab at MSKCC.">
+<meta name="description" content="Endoderm Perturb-Seq Browser — explore transcription factor perturbation effects on gene expression during human definitive endoderm differentiation. From Huangfu Lab at MSK.">
 <meta property="og:title" content="Endoderm Perturb-Seq Browser">
-<meta property="og:description" content="Explore transcription factor perturbation effects on gene modules during human definitive endoderm differentiation — Huangfu Lab, MSKCC.">
+<meta property="og:description" content="Explore transcription factor perturbation effects on gene modules during human definitive endoderm differentiation — Huangfu Lab, MSK.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ request.url }}">
 <meta property="og:image" content="{{ request.host_url }}static/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Endoderm Perturb-Seq Browser">
-<meta name="twitter:description" content="Explore transcription factor perturbation effects on gene modules during human definitive endoderm differentiation — Huangfu Lab, MSKCC.">
+<meta name="twitter:description" content="Explore transcription factor perturbation effects on gene modules during human definitive endoderm differentiation — Huangfu Lab, MSK.">
 <meta name="twitter:image" content="{{ request.host_url }}static/img/og-image.png">
 <link rel="canonical" href="{{ request.url }}">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GC188JTM9K"></script>
@@ -38,6 +38,19 @@
     align-items: center;
     overflow: hidden;
   }
+
+  .msk-affiliation {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 7px 16px;
+    text-align: center;
+    font-size: 12px;
+    background: rgba(255,255,255,0.6);
+    border-bottom: 1px solid rgba(30,36,72,0.08);
+  }
+  .msk-affiliation a { color: #6a7194; text-decoration: none; }
+  .msk-affiliation a:hover { color: #4a56b0; text-decoration: underline; }
 
   #bg-canvas {
     position: fixed;
@@ -376,6 +389,8 @@
 
 <canvas id="bg-canvas"></canvas>
 <div class="bg-glow"></div>
+
+<div class="msk-affiliation"><a href="https://www.mskcc.org/research/ski/labs/danwei-huangfu" target="_blank" rel="noopener">This lab is part of Memorial Sloan Kettering Cancer Center.</a></div>
 
 <div class="hero">
 

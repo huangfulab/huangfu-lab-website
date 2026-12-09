@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{% block meta_description %}Huangfu Lab studies developmental biology and human pluripotent stem cells at the Sloan Kettering Institute, MSKCC.{% endblock %}">
+<meta name="description" content="{% block meta_description %}Huangfu Lab studies developmental biology and human pluripotent stem cells at the Sloan Kettering Institute, MSK.{% endblock %}">
 <meta property="og:title" content="{{ self.title() }}">
 <meta property="og:description" content="{{ self.meta_description() }}">
 <meta property="og:type" content="website">
@@ -344,6 +344,10 @@ footer {
   border-top:1px solid var(--border); padding:28px 40px;
   text-align:center; font-size:12.5px; color:var(--text-muted);
 }
+.hero-sub .msk-affiliation { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+.hero-sub .msk-affiliation:hover { color:var(--accent); }
+footer a { color:inherit; text-decoration:none; }
+footer a:hover { text-decoration:underline; }
 .footer-logo {
   display:block; margin:0 auto 14px;
   height:28px; width:auto; opacity:0.55;
@@ -397,8 +401,9 @@ footer {
 </main>
 
 <footer>
-  <img class="footer-logo" src="/static/img/mskcc-logo.png" alt="Memorial Sloan Kettering Cancer Center">
-  &copy; {{ now.year }} Huangfu Lab &nbsp;·&nbsp; <a href="https://www.mskcc.org/research/ski/research" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Developmental Biology Program</a> &nbsp;·&nbsp; <a href="https://www.mskcc.org/research/ski" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Sloan Kettering Institute, MSKCC</a> &nbsp;·&nbsp; <a href="https://github.com/huangfulab" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">GitHub</a>
+  {# MSK logo hidden pending MSK Brand Team approval #}
+  {# <img class="footer-logo" src="/static/img/mskcc-logo.png" alt="Memorial Sloan Kettering Cancer Center"> #}
+  &copy; {{ now.year }} Huangfu Lab &nbsp;·&nbsp; <a href="https://www.mskcc.org/research/ski/research" target="_blank" rel="noopener">Developmental Biology Program</a> &nbsp;·&nbsp; <a href="https://www.mskcc.org/research/ski" target="_blank" rel="noopener">Sloan Kettering Institute, Memorial Sloan Kettering Cancer Center</a> &nbsp;·&nbsp; <a href="https://github.com/huangfulab" target="_blank" rel="noopener">GitHub</a>
 </footer>
 
 <script>

@@ -42,6 +42,17 @@ body {
     font-weight: 500;
 }
 
+/* MSK affiliation bar (required by MSK for external lab sites) */
+.msk-affiliation {
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--border);
+    padding: 0.35rem 1rem;
+    text-align: center;
+    font-size: 0.75rem;
+}
+.msk-affiliation a { color: var(--text-muted); text-decoration: none; }
+.msk-affiliation a:hover { color: var(--accent); text-decoration: underline; }
+
 /* Navigation */
 nav {
     background: rgba(255, 255, 255, 0.92);
